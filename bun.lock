@@ -18,7 +18,6 @@
         "@figma/eslint-plugin-figma-plugins": "^1.0.0",
         "@figma/plugin-typings": "^1.88.0",
         "@robot-inventor/oxlint-config": "^2.0.0",
-        "@robot-inventor/ts-utils": "^0.8.0",
         "@robot-inventor/tsconfig-base": "^7.0.0",
         "@rspack/dev-server": "^2.0.0",
         "@types/chroma-js": "^3.0.0",
@@ -234,8 +233,6 @@
     "@oxlint/plugins": ["@oxlint/plugins@1.94.0", "", {}, "sha512-YT6htikBOBQ00XDxZpRZLZ0anEDo7h9s4+YvjRU0/Ng/cLd0D6SZQ3tsms4g/GDer/z8UKlegC5iptEfyRXJcw=="],
 
     "@robot-inventor/oxlint-config": ["@robot-inventor/oxlint-config@2.2.0", "", { "dependencies": { "@next/eslint-plugin-next": "^16.4.5", "@oxlint/plugins": "^1.92.0", "eslint": "^10.14.0", "eslint-import-resolver-node": "^0.4.0", "eslint-import-resolver-typescript": "^4.4.5", "eslint-plugin-import-x": "^4.18.0", "eslint-plugin-jsdoc": "^65.4.5", "oxlint": "^1.92.0", "oxlint-plugin-react-doctor": "^0.9.22", "tsrs": "^0.23.0-ts7.1.0-beta" } }, "sha512-0xrh9jX3sQyMhtkqhiSvPhvlb3h6mFG/1MTqkBPFUBZS0Atr/TieLPDQbbV35RzXpqui+MzAZwCxmAt/vWwojQ=="],
-
-    "@robot-inventor/ts-utils": ["@robot-inventor/ts-utils@0.8.9", "", {}, "sha512-Kr+/aT5uAlQpfdxPn4s7fFyMT0eMkcqa/Y+0+LginckKRK9htX9LhcpAv0gRK5+aXSeBqCEb6iQSqGh/rUobPQ=="],
 
     "@robot-inventor/tsconfig-base": ["@robot-inventor/tsconfig-base@7.2.0", "", {}, "sha512-M3kXeBVcuS7QDrCva77iIlQ4MRG7Y2EnagnmJUj00cRuzlu0Qq++EZZpA7ySMJyyBZvLWfmwl2zVNh0/ANSabA=="],
 
