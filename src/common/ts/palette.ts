@@ -1,5 +1,6 @@
 import { Hct, argbFromHex, hexFromArgb } from "@material/material-color-utilities";
-import type { NonEmptyArray } from "@robot-inventor/ts-utils";
+
+type NonEmptyArray<T> = [T, ...T[]];
 
 type PaletteData = NonEmptyArray<{
     tone: number;
@@ -34,7 +35,7 @@ class Palette {
         const baseChroma = color.chroma;
         const baseTone = color.tone;
 
-        const hueList: NonEmptyArray<number> = [color.hue] as const;
+        const hueList: NonEmptyArray<number> = [color.hue];
 
         /* oxlint-disable no-magic-numbers */
         for (let i = 0; i < hueSize - 1; i++) {
