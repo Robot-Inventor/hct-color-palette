@@ -19,8 +19,8 @@ Just install it from the [Figma Community](https://www.figma.com/community/plugi
 First, run the following command.
 
 ```powershell
-npm install
-npm run build
+bun install
+bun run build
 ```
 
 Second, set up a local server and open `site/dist/index.html`.
@@ -30,12 +30,12 @@ Second, set up a local server and open `site/dist/index.html`.
 Here is a list of commands you can use during development.
 
 ```bash
-npm run build
-npm run dev # Watch all files
-npm run serve # Watch only the site files and start a local server
-npm run lint
-npm run format
-npm run format:check
+bun run build
+bun run dev # Watch all files
+bun run serve # Watch only the site files and start a local server
+bun run lint
+bun run format
+bun run format:check
 ```
 
 ## References
