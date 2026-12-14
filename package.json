@@ -37,7 +37,7 @@
     "@robot-inventor/oxlint-config": "^2.0.0",
     "@robot-inventor/tsconfig-base": "^7.0.0",
     "@rspack/dev-server": "^2.0.0",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.12",
     "chokidar": "^6.0.0",
     "fork-ts-checker-webpack-plugin": "^9.0.2",
     "html-webpack-plugin": "^5.6.3",
