@@ -18,7 +18,7 @@
     "build": "cross-env NODE_ENV=production rspack build",
     "dev": "cross-env NODE_ENV=development rspack build --watch",
     "serve": "cross-env NODE_ENV=development rspack serve --config rspack.serve.config.ts",
-    "lint": "oxlint src \"rspack.*.ts\"",
+    "lint": "oxlint --type-check src \"rspack.*.ts\"",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check ."
   },
@@ -44,7 +44,6 @@
     "fork-ts-checker-webpack-plugin": "^9.0.2",
     "html-webpack-plugin": "^5.6.3",
     "oxfmt": "^0.82.0",
-    "oxlint": "^1.83.0",
-    "typescript": "^7.0.0"
+    "oxlint": "^1.83.0"
   }
 }
