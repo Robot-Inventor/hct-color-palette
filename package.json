@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@figma/plugin-typings": "^1.88.0",
-    "@robot-inventor/oxlint-config": "^2.0.0",
+    "@robot-inventor/oxlint-config": "^2.2.2",
     "@robot-inventor/tsconfig-base": "^7.0.0",
     "@rspack/dev-server": "^2.2.3",
     "@types/node": "^26.6.12",
