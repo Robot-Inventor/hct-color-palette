@@ -4,7 +4,6 @@ import {
     LightningCssMinimizerRspackPlugin,
     SwcJsMinimizerRspackPlugin
 } from "@rspack/core";
-import ForkTsCheckerWebpackPlugin from "fork-ts-checker-webpack-plugin";
 import HtmlInlineScriptPlugin from "html-inline-script-webpack-plugin";
 import HtmlWebpackPlugin from "html-webpack-plugin";
 import { defineConfig } from "@rspack/cli";
@@ -16,8 +15,6 @@ import { watch } from "chokidar";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const isProduction = process.env["NODE_ENV"] === "production";
 
-const commonPlugins = [new ForkTsCheckerWebpackPlugin()];
-
 class WatchPlugin {
     // oxlint-disable-next-line class-methods-use-this
     public apply(compiler: Compiler): void {
@@ -26,6 +23,7 @@ class WatchPlugin {
         compiler.hooks.watchRun.tapAsync("WatchPlugin", (_params, callback) => {
             if (manifestWatcher) {
                 callback();
+
                 return;
             }
 
@@ -124,8 +122,7 @@ const figmaConfig = defineConfig({
                 }
             ]
         }),
-        new WatchPlugin(),
-        ...commonPlugins
+        new WatchPlugin()
     ]
 });
 
@@ -155,8 +152,7 @@ const siteConfig = defineConfig({
             filename: "index.html",
             template: "./src/common/html/ui.html",
             favicon: "./src/image/icon.svg"
-        }),
-        ...commonPlugins
+        })
     ]
 });
 /* oxlint-enable sort-keys */
