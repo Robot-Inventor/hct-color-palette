@@ -24,8 +24,8 @@
   },
   "dependencies": {
     "@material/material-color-utilities": "^0.4.0",
-    "@rspack/cli": "^2.0.0",
-    "@rspack/core": "^2.0.0",
+    "@rspack/cli": "^2.3.7",
+    "@rspack/core": "^2.3.7",
     "cross-env": "^10.1.0",
     "css-loader": "^7.1.5",
     "html-inline-script-webpack-plugin": "^3.1.0",
